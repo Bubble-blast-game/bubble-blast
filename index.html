@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="application-name" content="Bubble Blast">
+<meta name="theme-color" content="#172b70">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="icon" type="image/png"
+href="icons/bubble_blast_icon_alt_192.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b45">
+  <title>Bubble Shooter Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+
+    <header class="header">
+      <div class="brand">
+        <span class="logo">🫧</span>
+        <div>
+          <h1>Bubble Shooter</h1>
+          <p>POP • MATCH • WIN</p>
+        </div>
+      </div>
+      <button class="sound-btn" id="soundBtn">🔊</button>
+    </header>
+
+    
+<section class="score-board">
+
+    <div class="score-card">
+        <span>SCORE</span>
+        <strong id="score">0</strong>
+    </div>
+
+    <div class="score-card">
+        <span>LEVEL</span>
+        <strong id="level">1</strong>
+    </div>
+
+    <div class="score-card">
+        <span>BEST</span>
+        <strong id="best">0</strong>
+    </div>
+
+    <div class="score-card lives-card">
+        <span>LIVES</span>
+        <strong id="lives">❤️❤️❤️</strong>
+    </div>
+
+</section>
+
+<div class="game-controls">
+    <button id="pauseBtn">⏸ PAUSE</button>
+</div>
+
+
+    <section class="game-area">
+      <canvas id="gameCanvas"
+        width="360"
+        height="640">
+      </canvas>
+
+      <div class="overlay" id="overlay">
+        <div class="popup">
+          <h2 id="popupTitle">Bubble Shooter!</h2>
+          <p id="popupText">
+            Match three or more bubbles of the same colour.
+          </p>
+          <button id="startBtn">START GAME</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-panel">
+      <div class="next-bubble">
+        <span>NEXT BUBBLE</span>
+        <div id="nextPreview">🔵</div>
+      </div>
+
+      <button class="restart-btn" id="restartBtn">
+        ↻ Restart
+      </button>
+    </section>
+
+    <p class="instruction">
+      👆 Aim with your finger and tap to shoot!
+    </p>
+
+    <footer>
+      <p>Made with ❤️ • Bubble Shooter Pro</p>
+    </footer>
+
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(145deg, #07112d, #182c64, #101b45);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 16px 10px;
+}
+
+.game-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 38px;
+}
+
+.brand h1 {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.brand p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #8fbcff;
+  margin-top: 5px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.sound-btn {
+  background: #263c78;
+  color: white;
+  border-radius: 50%;
+  width: 43px;
+  height: 43px;
+  font-size: 20px;
+}
+
+.score-board {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 14px;
+}
+
+.score-card {
+  background: linear-gradient(145deg, #253e7d, #192b5a);
+  border: 1px solid #4565a8;
+  flex: 1;
+  padding: 12px 5px;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.score-card span {
+  disp
+/* VERSION 3 CONTROLS */
+
+.score-board {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.lives-card strong {
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+.game-controls {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+#pauseBtn {
+    padding: 13px 35px;
+    border: 1px solid #86b5ff;
+    border-radius: 30px;
+    background: linear-gradient(
+        135deg,
+        #3159a8,
+        #14285f
+    );
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+lay: block;
+  color: #9dbaf3;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.score-card strong {
+  font-size: 21px;
+}
+
+.game-area {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 3px solid #6387d5;
+  border-radius: 19px;
+  background: #d9e6ff;
+  box-shadow: 0 8px 30px #0007;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+.bottom-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 17px;
+  background: #1c3064;
+  border: 1px solid #4564a4;
+  border-radius: 15px;
+  padding: 12px 17px;
+}
+
+.next-bubble span {
+  display: block;
+  font-size: 10px;
+  color: #a9c6ff;
+  letter-spacing: 1px;
+}
+
+#nextPreview {
+  font-size: 28px;
+  margin-top: 5px;
+}
+
+.restart-btn {
+  padding: 12px 21px;
+  background: linear-gradient(135deg, #ffcc45, #ff8d31);
+  color: #332047;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+.instruction {
+  text-align: center;
+  color: #b6ceff;
+  font-size: 12px;
+  margin-top: 17px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 23px;
+  color: #8299c9;
+  font-size: 11px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #081735bb;
+  z-index: 5;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.popup {
+  width: 85%;
+  padding: 27px 20px;
+  background: linear-gradient(145deg, #274d96, #14275b);
+  border: 2px solid #83adff;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 10px 35px #0008;
+}
+
+.popup h2 {
+  font-size: 26px;
+  margin-bottom: 13px;
+}
+
+.popup p {
+  color: #d0dfff;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+#startBtn {
+  background: linear-gradient(135deg, #ffdb4d, #ff8e35);
+  color: #302047;
+  border-radius: 30px;
+  padding: 15px 27px;
+  font-size: 14px;
+  width: 100%;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+/* =================================
+   BUBBLE SHOOTER PRO - VERSION 2
+   PREMIUM VISUAL UPGRADE
+================================= */
+
+.game-area {
+    position: relative;
+    overflow: hidden;
+    border: 3px solid #82adff;
+    border-radius: 30px;
+    background: linear-gradient(
+        145deg,
+        #eaf4ff,
+        #b5ccff
+    );
+    box-shadow:
+        0 0 20px rgba(90, 145, 255, 0.25),
+        inset 0 0 25px rgba(255,255,255,0.4);
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 360 / 640;
+    touch-action: none;
+    user-select: none;
+}
+
+button {
+    transition:
+        transform 0.15s ease,
+        filter 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+button:active {
+    transform: scale(0.96);
+    filter: brightness(1.15);
+}
+
+#startBtn {
+    background: linear-gradient(
+        110deg,
+        #ffdf40,
+        #ff902b
+    );
+    color: #19254c;
+    font-weight: 800;
+    border: 2px solid rgba(255,255,255,0.65);
+    box-shadow:
+        0 5px 20px rgba(255,150,35,0.35);
+}
+
+.score-card {
+    background: linear-gradient(
+        145deg,
+        rgba(65, 105, 190, 0.7),
+        rgba(22, 43, 105, 0.9)
+    );
+    border: 1px solid rgba(150,190,255,0.45);
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15),
+        inset 0 1px 0 rgba(255,255,255,0.2);
+}
+
+.overlay {
+    backdrop-filter: blur(5px);
+}
+
+.popup {
+    animation: popupAppear 0.4s ease-out;
+    box-shadow:
+        0 15px 45px rgba(0,0,0,0.25),
+        0 0 20px rgba(100,150,255,0.2);
+}
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.sound-btn {
+    transition: transform 0.2s ease;
+}
+
+.sound-btn:active {
+    transform: rotate(-12deg) scale(0.9);
+}

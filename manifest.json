@@ -1,0 +1,25 @@
+
+{
+  "id": "bubble-blast",
+  "name": "Bubble Blast",
+  "short_name": "Bubble Blast",
+  "description": "A colourful and exciting bubble shooter game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101a50",
+  "theme_color": "#172b70",
+  "icons": [
+    {
+      "src": "icons/bubble_blast_icon_alt_192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/bubble_blast_icon_alt_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
